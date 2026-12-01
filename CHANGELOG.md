@@ -9,6 +9,19 @@
 <p>Los cambios de cada versión se agrupan en <b>Añadido</b>, <b>Cambiado</b>, <b>Corregido</b> y <b>Eliminado</b>.</p>
 </div>
 
+## [`00-00-01-29`] - 2026-12-01
+
+## Añadido
+
+- Agregado contenido en `documentacion/bases_de_datos/mysql_mariadb/construccion_guiones/funciones.md`.
+
+## Cambiado
+
+- Corregida y ampliada la estructura técnica y el ejemplo de `nftables` en `documentacion/seguridad/firewall/nftables/teoria_nftables.md`.
+- Alterado contneido en `documentacion/seguridad/firewall/nftables/nftables.conf`.
+
+---
+
 ## [`00-00-01-28`] - 2026-11-19
 
 ## Añadido

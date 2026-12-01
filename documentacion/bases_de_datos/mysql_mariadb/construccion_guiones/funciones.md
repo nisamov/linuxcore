@@ -122,3 +122,42 @@ DELIMITER ;
 ```sql
 SELECT hayHuecos();   -- 1 con los datos de prueba (3 filas, id máximo 4)
 ```
+
+```sql
+DROP FUNCTION IF EXISTS iva;
+DELIMITER //
+CREATE FUNCTION iva(precio DECIMAL(10,2), porcentaje INT) RETURNS DECIMAL(10,2) DETERMINISTIC
+BEGIN
+    RETURN precio + precio * porcentaje / 100;
+END //
+DELIMITER ;
+
+SELECT iva(100, 21);
+
+
+DROP FUNCTION IF EXISTS iva2;
+DELIMITER //
+CREATE FUNCTION iva2(precio DECIMAL(10,2), porcentaje INT) RETURNS DECIMAL(10,2) DETERMINISTIC
+BEGIN
+    DECLARE preciofinal DECIMAL(10,2);
+    SET preciofinal = precio + precio * porcentaje / 100;
+    RETURN preciofinal;
+END //
+DELIMITER ;
+
+SELECT iva2(100, 21);
+```
+
+```sql
+DROP FUNCTION IF EXISTS area_circulo;
+DELIMITER //
+CREATE FUNCTION area_circulo(radio DECIMAL(10,2)) RETURNS DECIMAL(10,2) DETERMINISTIC
+BEGIN
+    DECLARE area DECIMAL(10,2);
+    SET area = PI() * radio * radio;
+    RETURN area;
+END //
+DELIMITER ;
+
+SELECT area_circulo(10);
+```
