@@ -9,6 +9,24 @@
 <p>Los cambios de cada versión se agrupan en <b>Añadido</b>, <b>Cambiado</b>, <b>Corregido</b> y <b>Eliminado</b>.</p>
 </div>
 
+## [`00-00-01-30`] - 2026-12-04
+
+## Añadido
+
+- Creación de documentación de Python en `documentacion/programacion/python/`, incluyendo guía general, variables, operadores, estructuras de control, bucles, estructuras de datos, funciones, excepciones, archivos, módulos, entornos virtuales, programación orientada a objetos y argumentos de línea de comandos.
+- Creación de documentación Markdown para PHP en `documentacion/programacion/php/`, con páginas sobre comentarios, variables, concatenación, conversión, condicionales y funciones.
+
+## Cambiado
+
+- Actualizado `README.md` con enlaces a la documentación de Python y a las nuevas páginas Markdown de PHP.
+- Convertidos los ejemplos de PHP y Python a bloques de código dentro de documentación Markdown.
+
+## Eliminado
+
+- Eliminados los archivos auxiliares `.php` y `.py` sustituidos por sus equivalentes documentados en Markdown dentro de `documentacion/programacion/php/` y `documentacion/programacion/python/`.
+
+---
+
 ## [`00-00-01-29`] - 2026-12-01
 
 ## Añadido
